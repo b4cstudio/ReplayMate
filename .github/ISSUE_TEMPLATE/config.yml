@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Get ReplayMate
+    url: https://apps.microsoft.com/detail/9NGHKS4HQW44?cid=github
+    about: Install or update ReplayMate from the Microsoft Store.
+  - name: Email support
+    url: mailto:b4cstudio@outlook.com
+    about: For anything you would rather not post in public.

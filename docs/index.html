@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReplayMate – Macro Recorder &amp; Auto Clicker for Windows</title>
+<meta name="description" content="ReplayMate records your mouse and keyboard once and replays it whenever you need it. Build macros without code, click on images, schedule daily tasks and control other PCs on your network.">
+<link rel="canonical" href="https://b4cstudio.github.io/ReplayMate/">
+<link rel="icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReplayMate – Macro Recorder &amp; Auto Clicker for Windows">
+<meta property="og:description" content="Record your mouse and keyboard once, then replay it whenever you need it.">
+<meta property="og:url" content="https://b4cstudio.github.io/ReplayMate/">
+<meta property="og:image" content="https://b4cstudio.github.io/ReplayMate/assets/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ReplayMate",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "Macro recorder and auto clicker for Windows: record your mouse and keyboard once, then replay it whenever you need it.",
+  "url": "https://b4cstudio.github.io/ReplayMate/",
+  "downloadUrl": "https://apps.microsoft.com/detail/9NGHKS4HQW44?cid=web",
+  "image": "https://b4cstudio.github.io/ReplayMate/assets/hero.png",
+  "screenshot": "https://b4cstudio.github.io/ReplayMate/assets/feature-02.png",
+  "author": { "@type": "Organization", "name": "B4C Studio" }
+}
+</script>
+<style>
+  :root {
+    --bg: #f7f9fc; --surface: #ffffff; --fg: #1b1b1b; --muted: #5d5d5d;
+    --accent: #005fb8; --accent-fg: #ffffff; --line: #e3e7ee; --band: #eaf2fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1c1c; --surface: #262626; --fg: #f3f3f3; --muted: #c5c5c5;
+      --accent: #60cdff; --accent-fg: #003a5c; --line: #383838; --band: #1f2a33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  a { color: var(--accent); }
+  img, video { max-width: 100%; height: auto; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  header.top { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; color: var(--fg); text-decoration: none; }
+  .brand img { width: 32px; height: 32px; }
+  nav a { margin-left: 20px; text-decoration: none; color: var(--muted); font-size: 15px; }
+  nav a:hover { color: var(--accent); }
+  .hero { text-align: center; padding: 48px 0 32px; }
+  .hero img.icon { width: 96px; height: 96px; margin: 0 auto 16px; }
+  h1 { font: 600 clamp(32px, 5vw, 52px)/1.15 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 0 0 12px; }
+  .lead { font-size: clamp(18px, 2.2vw, 22px); color: var(--muted); max-width: 720px; margin: 0 auto 28px; }
+  .store img { width: 220px; margin: 0 auto; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .video { margin: 40px auto 0; max-width: 960px; border-radius: 12px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.18); background: #000; }
+  section { padding: 56px 0; }
+  section.band { background: var(--band); }
+  h2 { font: 600 30px/1.2 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 0 0 24px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  .shots { display: grid; gap: 28px; }
+  figure { margin: 0; }
+  figure img { border-radius: 10px; border: 1px solid var(--line); }
+  figcaption { text-align: center; color: var(--muted); font-size: 15px; margin-top: 8px; }
+  .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .steps .card::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-fg); font-weight: 600; margin-bottom: 10px; }
+  kbd { font: 600 14px "Cascadia Mono", Consolas, monospace; background: var(--surface); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--line); font-size: 16px; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  .table-wrap { overflow-x: auto; }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+  .cta { text-align: center; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+  @media (max-width: 640px) { nav a:not(.keep) { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">ReplayMate</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a class="keep" href="https://github.com/b4cstudio/ReplayMate/issues/new/choose">Support</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <img class="icon" src="assets/icon.png" alt="ReplayMate icon" width="96" height="96">
+    <h1>Macro recorder &amp; auto clicker for Windows</h1>
+    <p class="lead">Record your mouse and keyboard once, then replay it whenever you need it: in order, repeated, faster or slower. No code needed.</p>
+    <a class="store" href="https://apps.microsoft.com/detail/9NGHKS4HQW44?cid=web"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft"></a>
+    <p class="note">Windows 10 22H2 or later · x64 and ARM64 · App interface in English</p>
+    <div class="video" id="trailer">
+      <video controls muted playsinline preload="metadata" poster="assets/trailer-thumbnail.png" width="1920" height="1080">
+        <source src="assets/trailer.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</div>
+
+<section id="features" class="band">
+  <div class="wrap">
+    <h2>Take the repetitive clicking off your hands</h2>
+    <div class="grid">
+      <div class="card"><h3>Record and replay</h3><p>Press <kbd>F9</kbd> in any app, do the job once, press <kbd>F8</kbd>. Replay in any order, repeated, at 0.5x, 1x, 2x or 4x speed.</p></div>
+      <div class="card"><h3>Build macros without code</h3><p>Clicks, typed text, hotkeys, scrolls, drags, delays and Show desktop. Human-like moves vary their timing on every replay.</p></div>
+      <div class="card"><h3>Click on what you see</h3><p>Capture part of the screen; ReplayMate finds it again and clicks on it, even if it moved. Wait for an image to appear.</p></div>
+      <div class="card"><h3>Reuse what you recorded</h3><p>Include one recording in another: log in once, reuse the login in every macro that needs it.</p></div>
+      <div class="card"><h3>Run tasks every day</h3><p>Play recordings at set times with schedule mode, and keep a history of every run.</p></div>
+      <div class="card"><h3>Control other PCs</h3><p>Mirror your live mouse and keyboard to up to 16 PCs on your network, or send recordings for them to play.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap shots">
+    <figure><img src="assets/feature-02.png" alt="The action editor with clicks, keys, typed text, delays and image searches" loading="lazy" width="1920" height="1080"><figcaption>Build macros without code: clicks, keys, typed text, delays, image searches and other recordings.</figcaption></figure>
+    <div class="grid">
+      <figure><img src="assets/feature-03.png" alt="The play page with order, repeat count and speed" loading="lazy" width="1920" height="1080"><figcaption>Replay your way: order, repeat count and speed.</figcaption></figure>
+      <figure><img src="assets/feature-04.png" alt="The tasks page with daily times" loading="lazy" width="1920" height="1080"><figcaption>Daily tasks: schedule mode plays your recordings at their times.</figcaption></figure>
+      <figure><img src="assets/feature-05.png" alt="Server mode sending input to PCs on the network" loading="lazy" width="1920" height="1080"><figcaption>Control other PCs on your network.</figcaption></figure>
+      <figure><img src="assets/feature-06.png" alt="ReplayMate in light and dark mode" loading="lazy" width="1920" height="1080"><figcaption>At home in Windows 11: light and dark mode, keyboard and Narrator friendly.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="band">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="card"><h3>Record</h3><p>Press <kbd>F9</kbd> and work as usual in any app.</p></div>
+      <div class="card"><h3>Stop</h3><p>Press <kbd>F8</kbd>. The recording is saved in your library.</p></div>
+      <div class="card"><h3>Refine</h3><p>Open the editor to change, reorder or add steps, or add an image search.</p></div>
+      <div class="card"><h3>Replay or schedule</h3><p>Play it now, repeat it, or let a daily task run it for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>System requirements</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th></th><th>Minimum</th><th>Recommended</th></tr>
+        <tr><td>OS</td><td>Windows 10 version 22H2</td><td>Windows 11</td></tr>
+        <tr><td>Architecture</td><td>x64 or ARM64</td><td>x64 or ARM64</td></tr>
+        <tr><td>Memory</td><td>4 GB</td><td>8 GB</td></tr>
+        <tr><td>Network</td><td>Local network for server and client mode</td><td>Private network profile</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Does ReplayMate send my recordings anywhere?</summary><p>No. Recordings, tasks and settings stay on your PC. ReplayMate has no account and collects no telemetry. Only server and client mode send data, and only to PCs on your local network that you connect. See the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+    <details><summary>Are passwords I type while recording kept?</summary><p>Yes. A recording holds everything you type while recording, unencrypted. Do not record what you would not write down.</p></details>
+    <details><summary>Can it work on the lock screen or a UAC prompt?</summary><p>No. Windows does not let any app send input to the sign-in screen, the lock screen or the User Account Control prompt, so ReplayMate stops there.</p></details>
+    <details><summary>Do the other PCs need ReplayMate too?</summary><p>Yes. Every PC in server and client mode runs ReplayMate and is on the same local network. A server handles up to 16 PCs.</p></details>
+    <details><summary>Can I move my macros to a new PC?</summary><p>Yes. Back up all recordings, tasks and settings to one file and restore it on the new PC.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Stop doing it by hand</h2>
+    <a class="store" href="https://apps.microsoft.com/detail/9NGHKS4HQW44?cid=web"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft"></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 B4C Studio</span>
+    <span><a href="privacy-policy.html">Privacy policy</a> · <a href="https://github.com/b4cstudio/ReplayMate/issues/new/choose">Report a problem</a> · <a href="mailto:b4cstudio@outlook.com">b4cstudio@outlook.com</a></span>
+  </div>
+</footer>
+</body>
+</html>
